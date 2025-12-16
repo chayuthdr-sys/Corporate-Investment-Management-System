@@ -5,8 +5,8 @@
 ![Tech Stack](https://img.shields.io/badge/Stack-PowerApps%20%7C%20SharePoint%20%7C%20Data%20Modeling-orange)
 
 ##  Executive Summary (สรุปภาพรวมในมุม Data)
- Application นี้ถูกออกแบบมาเพื่อ **แก้ปัญหาข้อมูลที่ไม่มีโครงสร้าง (Unstructured Data)** และลดความผิดพลาดของข้อมูล (Human Error) ตั้งแต่ต้นน้ำ
-ในฐานะผู้พัฒนา ผมเน้นการสร้าง **Standardized Data Entry** เพื่อให้ข้อมูลที่ถูกจัดเก็บมีความถูกต้อง (Accuracy) และพร้อมสำหรับการนำไปทำ Data Analytics หรือ Business Intelligence ต่อไปได้ทันที
+ Application นี้ถูกออกแบบมาเพื่อ **แก้ปัญหาข้อมูลที่ไม่มีโครงสร้าง (Unstructured Data)** ผู้ใช้งานต่างคนต่างทำข้อมูลแยกกัน และลดความผิดพลาดของข้อมูล ตั้งแต่ต้นน้ำ
+ในฐานะผู้พัฒนา ผมเน้นการสร้างข้อมูลที่ถูกจัดเก็บมีความถูกต้อง (Accuracy) และพร้อมสำหรับการนำไปทำ Data Analytics หรือ Business Intelligence ต่อไปได้ทันที
 
 ---
 
@@ -119,9 +119,13 @@ erDiagram
     PERMISSION_GROUP ||--o{ GROUP_INVESTMENT_MAP : controls_access
     INVESTMENT ||--o{ GROUP_INVESTMENT_MAP : is_controlled_by
 ```
+# Example UI
+<img width="792" height="443" alt="image" src="https://github.com/user-attachments/assets/ca5063a4-7f1a-4dec-83cf-fc6fc3a01507" />
 
 
-##  Investment mockup dashboard
+
+
+##  Investment mockup dashboard 
 
 ```mermaid
 pie
@@ -131,7 +135,7 @@ pie
     "04 Issue PO" : 50000000
     "05 Start Operation" : 30000000
 ```
-
+### ตัวอย่างข้อมูลแสดงรายละเอียดงบโครงการการลงทุนในแต่ละสถานะ
 
 ### A. Filter & Summary
 
@@ -162,4 +166,15 @@ pie
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | A | 23.00 M | 12.70 M | 12.29 M | 2.00 M | 49.98 M |
 | **Grand Total** | **23.00 M** | **12.70 M** | **12.29 M** | **2.00 M** | **49.98 M** |
+
+##  Conclusion
+
+**Corporate Investment Management System** ถูกพัฒนาขึ้นเพื่อยกระดับกระบวนการบริหารการลงทุนขององค์กรให้มีประสิทธิภาพสูงสุด โดยเปลี่ยนจากการจัดการแบบ Manual มาสู่ระบบ Digital เต็มรูปแบบ
+
+**สิ่งที่ระบบนี้มอบให้:**
+* **Centralized Data:** รวบรวมข้อมูลการลงทุนทั้งหมดไว้ในที่เดียว ง่ายต่อการสืบค้นและจัดการ
+* **Streamlined Workflow:** ลดความซับซ้อนของขั้นตอนการขออนุมัติ (Approval Process) ช่วยให้งานเดินเร็วขึ้น
+* **Real-time Decision:** ผู้บริหารสามารถติดตามสถานะและดูภาพรวมงบประมาณผ่าน Dashboard เพื่อตัดสินใจได้ทันที
+
+โปรเจกต์นี้ไม่เพียงแค่ช่วยลดงานเอกสาร แต่ยังสร้างความโปร่งใส (Transparency) และความแม่นยำในการวางแผนทางการเงินของบริษัท
     
